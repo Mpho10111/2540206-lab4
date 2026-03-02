@@ -9,16 +9,23 @@
 }
 
 .country-card{
+    background-color:gray;
+    padding: auto;
+    text-align: center;
     
 }
 
 .border-grid {
     display: grid; /* or display: flex */
     /* Additional layout properties */
+    margin: 20px;
+
 }
 
 .error {
-    color: pink;
+    color: red;
+    text-align: center;
+    
     /* Additional styling */
 }
 
