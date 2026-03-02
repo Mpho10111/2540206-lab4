@@ -4,6 +4,10 @@
 
 
 async function searchCountry(countryName) {
+    if(!countryName){
+        showError("Please enter a country name.");
+        return;
+    }
     try {
         // Show loading spinner
         document.getElementById("loading-spinner")
@@ -15,7 +19,7 @@ async function searchCountry(countryName) {
         document.getElementById("error-message").textContent = "";  
 
         // Fetch country data
-        const response = await fetch(`https://restcountries.com/v3.1/name/${countryName}`);
+        const response = await fetch(`https://restcountries.com/v3.1/name/${countryName}?fullText=true`);
 
         if(!response.ok) {
             throw new Error("Country not found");
